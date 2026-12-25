@@ -1,6 +1,10 @@
-# 📄 Async PDF Chatbot – AI-Powered Document Q&A
+# 📄 Async PDF Chatbot -- AI-Powered Document Q&A
 
-An AI-powered PDF chatbot that allows users to upload PDF documents and ask questions using natural language. Built with FastAPI, LangChain, LangGraph, and ChromaDB, the application uses Retrieval-Augmented Generation (RAG) to generate context-aware answers from uploaded documents.
+An AI-powered PDF chatbot that allows users to upload PDF documents and
+ask questions using natural language. Built with FastAPI, LangChain,
+LangGraph, and ChromaDB, the application uses Retrieval-Augmented
+Generation (RAG) to generate context-aware answers from uploaded
+documents.
 
 ## 🚀 Features
 
@@ -37,28 +41,26 @@ An AI-powered PDF chatbot that allows users to upload PDF documents and ask ques
 - SQLAlchemy database integration.
 - Database migrations using Alembic.
 - API testing using Pytest.
-- Docker and Docker Compose configuration.
 
 ## 🛠️ Tech Stack
 
-| Category | Technologies |
-| --- | --- |
-| Programming Language | Python |
-| Backend Framework | FastAPI |
-| LLM Framework | LangChain |
-| Agent & Workflow Orchestration | LangGraph |
-| Vector Database | ChromaDB |
-| Embeddings | Hugging Face |
-| Relational Database | MySQL |
-| ORM | SQLAlchemy |
-| Database Migrations | Alembic |
-| Authentication | JWT |
-| Testing | Pytest |
-| Containerization | Docker |
+  Category                         Technologies
+  -------------------------------- --------------
+  Programming Language             Python
+  Backend Framework                FastAPI
+  LLM Framework                    LangChain
+  Agent & Workflow Orchestration   LangGraph
+  Vector Database                  ChromaDB
+  Embeddings                       Hugging Face
+  Relational Database              MySQL
+  ORM                              SQLAlchemy
+  Database Migrations              Alembic
+  Authentication                   JWT
+  Testing                          Pytest
 
 ## 🏗️ Project Architecture
 
-```text
+``` text
 async_pdf_chatbot/
 │
 ├── backend/
@@ -72,8 +74,7 @@ async_pdf_chatbot/
 │   │
 │   ├── migrations/
 │   ├── tests/
-│   ├── requirements.txt
-│   └── Dockerfile
+│   └── requirements.txt
 │
 ├── frontend/
 │   ├── api/
@@ -82,7 +83,6 @@ async_pdf_chatbot/
 │   ├── utils/
 │   └── app.py
 │
-├── docker-compose.yml
 ├── pytest.ini
 └── README.md
 ```
@@ -92,16 +92,20 @@ async_pdf_chatbot/
 1. **PDF Upload:** User uploads a PDF document.
 2. **Text Extraction:** Extract text from the uploaded PDF.
 3. **Text Splitting:** Split extracted text into smaller chunks.
-4. **Embedding Generation:** Convert text chunks into vector embeddings.
+4. **Embedding Generation:** Convert text chunks into vector
+    embeddings.
 5. **Vector Storage:** Store embeddings in ChromaDB.
-6. **Question Processing:** Convert the user's question into an embedding.
+6. **Question Processing:** Convert the user's question into an
+    embedding.
 7. **Similarity Search:** Retrieve relevant document chunks.
-8. **Answer Generation:** Pass retrieved context and the question to the LLM.
+8. **Answer Generation:** Pass retrieved context and the question to
+    the LLM.
 9. **Response:** Generate a context-aware answer for the user.
 
 ## 🧠 Conversational Memory
 
-LangGraph is used to maintain conversational state across chat interactions.
+LangGraph is used to maintain conversational state across chat
+interactions.
 
 - Maintains conversation history using thread-based state.
 - Supports contextual follow-up questions.
@@ -116,55 +120,60 @@ LangGraph is used to maintain conversational state across chat interactions.
 - Git
 - Required API keys for your configured LLM provider.
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
-```bash
+``` bash
 git clone https://github.com/dimplekumardr6-ops/async-pdf-chatbot.git
-
 cd async-pdf-chatbot
 ```
 
-### 2. Create and activate a virtual environment
+### 2. Create and Activate a Virtual Environment
 
-```bash
+``` bash
 python -m venv venv
 ```
 
-Windows:
+**Windows:**
 
-```bash
+``` bash
 venv\Scripts\activate
 ```
 
-### 3. Install backend dependencies
+### 3. Install Backend Dependencies
 
-```bash
+``` bash
 cd backend
-
 pip install -r requirements.txt
 ```
 
-### 4. Configure environment variables
+### 4. Configure Environment Variables
 
-Create a `.env` file inside the backend directory and configure the required database credentials, API keys, JWT settings, and application configuration.
+Create a `.env` file inside the backend directory and configure the
+required:
 
-Do not upload your `.env` file to GitHub.
+- Database credentials.
+- LLM provider API keys.
+- JWT settings.
+- Application configuration.
 
-### 5. Run database migrations
+**Important:** Never upload your `.env` file or expose API keys and
+secrets on GitHub.
 
-```bash
+### 5. Run Database Migrations
+
+``` bash
 alembic upgrade head
 ```
 
-### 6. Start the FastAPI server
+### 6. Start the FastAPI Server
 
-```bash
+``` bash
 uvicorn app.main:app --reload
 ```
 
-### 7. Access API documentation
+### 7. Access API Documentation
 
-Open:
+Open the following URL in your browser:
 
 <http://127.0.0.1:8000/docs>
 
@@ -172,13 +181,9 @@ Open:
 
 Run automated tests using Pytest:
 
-```bash
+``` bash
 pytest -v
 ```
-
-## 🐳 Docker
-
-The project includes Docker and Docker Compose configuration for containerized development and deployment.
 
 ## 🎯 Learning Outcomes
 
@@ -192,16 +197,31 @@ Through this project, I gained practical experience in:
 - Managing conversational workflows using LangGraph.
 - Implementing database relationships and migrations.
 - Writing automated tests using Pytest.
-- Containerizing applications using Docker.
+
+## 🔮 Future Improvements
+
+- Dockerize the backend and frontend applications.
+- Configure Docker Compose to manage application services.
+- Deploy the application to a cloud hosting platform.
+- Configure production-ready environment variables and secrets.
+- Implement production logging and monitoring.
+- Improve scalability and performance.
+- Explore additional RAG optimization techniques.
 
 ## 👨‍💻 Author
 
-### Dimple Kumar
+**Dimple Kumar**
 
-BE – Information Science & Engineering
+BE -- Information Science & Engineering
 
 GitHub: [@dimplekumardr6-ops](https://github.com/dimplekumardr6-ops)
 
----
+## 🎥 Project Demo
 
-⭐ If you find this project interesting, feel free to explore the repository!
+[Watch DocuChat
+Demo](https://drive.google.com/file/d/1KPEDTu1AjVm3rfzVpnvLeY0gvw5x8s-_/view?usp=sharing)
+
+------------------------------------------------------------------------
+
+⭐ If you find this project interesting, feel free to explore the
+repository!
