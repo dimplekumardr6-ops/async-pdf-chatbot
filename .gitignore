@@ -1,0 +1,65 @@
+
+# ==================================
+# ENVIRONMENT VARIABLES AND SECRETS
+# ==================================
+.env
+.env.*
+!.env.example
+
+# ==================================
+# PYTHON VIRTUAL ENVIRONMENTS
+# ==================================
+.venv/
+venv/
+env/
+
+# ==================================
+# PYTHON CACHE FILES
+# ==================================
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# ==================================
+# IDE SETTINGS
+# ==================================
+.vscode/
+.idea/
+
+# ==================================
+# CHROMA VECTOR DATABASE
+# ==================================
+chroma_db/
+backend/chroma_db/
+
+# ==================================
+# UPLOADED PDF FILES
+# ==================================
+uploads/
+backend/uploads/
+
+# ==================================
+# LOG FILES
+# ==================================
+*.log
+
+# ==================================
+# COVERAGE REPORTS
+# ==================================
+.coverage
+htmlcov/
+
+# ==================================
+# FRONTEND GENERATED FILES
+# ==================================
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.next/
+
+# ==================================
+# OPERATING SYSTEM FILES
+# ==================================
+.DS_Store
+Thumbs.db

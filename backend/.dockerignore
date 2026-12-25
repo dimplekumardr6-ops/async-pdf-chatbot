@@ -1,0 +1,30 @@
+
+# Environment files
+.env
+.env.*
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Chroma database
+chroma_db/
+
+# Uploaded PDFs
+uploads/
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Git
+.git/
