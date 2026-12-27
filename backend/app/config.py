@@ -18,6 +18,8 @@ class Settings(BaseSettings):
     REFRESH_TOKEN_EXPIRE_DAYS: int = 7
     PASSWORD_RESET_TOKEN_EXPIRE_MINUTES: int = 5
 
+    HF_TOKEN:str
+
     SMTP_HOST: str
     SMTP_PORT: int = 587
     SMTP_USERNAME: str

@@ -1,9 +1,11 @@
 
 from langchain_huggingface import HuggingFaceEmbeddings
 
+from app.config import settings
 
 embeddings = HuggingFaceEmbeddings(
-    model_name="sentence-transformers/all-MiniLM-L6-v2"
+    model_name="sentence-transformers/all-MiniLM-L6-v2",
+    model_kwargs={"token": settings.HF_TOKEN},
 )
 
 

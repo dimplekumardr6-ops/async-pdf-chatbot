@@ -3,7 +3,7 @@ import asyncio
 import re
 from pathlib import Path
 
-import fitz
+import pymupdf
 from docx import Document
 
 from langchain_community.document_loaders import (
@@ -77,7 +77,7 @@ def split_document_text(text: str) -> list[str]:
 
 def extract_pdf_links(file_path: str) -> list[str]:
 
-    pdf = fitz.open(file_path)
+    pdf = pymupdf.open(file_path)
 
     try:
         links = []
